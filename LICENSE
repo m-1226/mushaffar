@@ -1,0 +1,30 @@
+MUSHAFFAR PROPRIETARY & AUDIT-ONLY LICENSE
+
+Copyright (c) 2026 Mahmoud Ashraf. All Rights Reserved.
+
+1. Grant of Limited Audit Rights
+Permission is hereby granted, free of charge, to any individual or security
+researcher solely to view, download, and execute the source files and test
+scripts contained in this repository ("Audit Materials") for the purpose of
+verifying the cryptographic implementation, security properties, and integrity
+of official Mushaffar releases.
+
+2. Restrictions
+Except as expressly permitted in Section 1, you may NOT:
+  (a) copy, fork for redistribution, publish, sublicense, sell, or distribute
+      the Audit Materials or any official Mushaffar binary, in whole or in part;
+  (b) modify, adapt, translate, or create derivative works based on the Audit
+      Materials or Mushaffar;
+  (c) incorporate any portion of the Audit Materials into any other software,
+      product, or service (commercial or non-commercial);
+  (d) remove or alter any copyright, trademark, or proprietary notices.
+
+3. Official Binaries
+Official Mushaffar binaries published in GitHub Releases are licensed for
+personal end-user evaluation and use only, not for redistribution, reverse
+engineering for cloning, or resale.
+
+4. Disclaimer of Warranty
+THE SOFTWARE AND AUDIT MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
