@@ -48,6 +48,8 @@ Payload layout (`v2`/`v3`, Base64-encoded):
 3. **Verify release binary integrity:**
    Compare downloaded release installers against the SHA-256 checksums published with each release.
 
-## 4. Reporting a Vulnerability
+## 4. Rules of Engagement & Reporting a Vulnerability
 
-Please report suspected security issues via [GitHub Issues](https://github.com/m-1226/mushaffar/issues) (without posting personal credentials or exploit material) or contact the author directly via the links on the website/store listing.
+- **In Scope:** Local testing on your own device using dummy/test vaults, independent verification of `.mushaffar` exports, and static review of `security-core/`.
+- **Out of Scope:** Automated scanning, stress testing, or brute-forcing live cloud endpoints (Firebase, Cloud Functions, Gumroad), and social engineering.
+- **Responsible Disclosure:** Please report suspected security issues privately before public disclosure (open a lightweight issue in [GitHub Issues](https://github.com/m-1226/mushaffar/issues) requesting private contact, or reach out via the official contact link on the store/website—**never** post real passwords, `.mushaffar` backups containing personal data, or license keys publicly).

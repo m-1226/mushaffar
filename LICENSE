@@ -9,7 +9,7 @@ scripts contained in this repository ("Audit Materials") for the purpose of
 verifying the cryptographic implementation, security properties, and integrity
 of official Mushaffar releases.
 
-2. Restrictions
+2. Code & Distribution Restrictions
 Except as expressly permitted in Section 1, you may NOT:
   (a) copy, fork for redistribution, publish, sublicense, sell, or distribute
       the Audit Materials or any official Mushaffar binary, in whole or in part;
@@ -17,14 +17,29 @@ Except as expressly permitted in Section 1, you may NOT:
       Materials or Mushaffar;
   (c) incorporate any portion of the Audit Materials into any other software,
       product, or service (commercial or non-commercial);
-  (d) remove or alter any copyright, trademark, or proprietary notices.
+  (d) scrape, index, or use the Audit Materials to train commercial AI or
+      machine-learning models;
+  (e) remove or alter any copyright, trademark, or proprietary notices.
 
-3. Official Binaries
-Official Mushaffar binaries published in GitHub Releases are licensed for
-personal end-user evaluation and use only, not for redistribution, reverse
-engineering for cloning, or resale.
+3. Official Binaries & Anti-Tampering
+Official Mushaffar binaries published in GitHub Releases are licensed solely for
+personal end-user evaluation and use. You may NOT patch, crack, decompile to
+bypass licensing or Pro checks, or distribute modified/repacked binaries.
 
-4. Disclaimer of Warranty
+4. Trademarks & Brand Assets
+"Mushaffar", "مُشفّر", and all associated logos, icons, and visual assets are
+the exclusive property and trademarks of Mahmoud Ashraf. Nothing in this
+license grants permission to use Mushaffar's name, icon, or branding to
+impersonate official apps, websites, or releases.
+
+5. Good-Faith Security Research Scope
+Good-faith security testing is limited strictly to local inspection of the
+Audit Materials and official binaries using your own test data. Automated
+scanning, brute-force, or denial-of-service testing against live cloud
+endpoints (Firebase, Cloud Functions, Gumroad, or Google APIs) is strictly
+prohibited.
+
+6. Disclaimer of Warranty
 THE SOFTWARE AND AUDIT MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
 KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
 MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.

@@ -1,0 +1,41 @@
+name: Bug Report / Tester Feedback
+description: Report a bug or share tester feedback on Mushaffar (do NOT include real passwords, secrets, or license keys).
+title: "[Tester] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Privacy reminder:** Never paste real passwords, TOTP secrets, license keys, or personal `.mushaffar` backup files into an issue. Use dummy test data only.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - macOS
+        - Windows
+        - iOS
+        - Android
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App Version
+      placeholder: e.g. 1.5.2 (build 63)
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      placeholder: Describe the issue or feedback clearly.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...

@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Mahmoud Ashraf. All Rights Reserved. Audit-Only — see LICENSE.
+
 import 'dart:convert';
 import 'dart:isolate';
 import 'dart:typed_data';
