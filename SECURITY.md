@@ -45,6 +45,7 @@ Payload layout (`v2`/`v3`, Base64-encoded):
    - TOTP UTC sync sends only header-only `HEAD` requests (`google.com/generate_204`, `cloudflare.com`).
    - Breach audit uses k-anonymity (5-character SHA-1 prefix only).
    - Cloud sync uploads only Base64-encoded `v3` `.mushaffar` ciphertext to `googleapis.com`.
+   - Desktop Pro license activation/verification (`activateLicense` / `checkLicense` on `us-central1-kryptor-app.cloudfunctions.net`) sends only your Gumroad license key and/or the email address bound to that license—never passwords, Master PINs, TOTP secrets, or vault data.
 3. **Verify release binary integrity:**
    Compare downloaded release installers against the SHA-256 checksums published with each release.
 

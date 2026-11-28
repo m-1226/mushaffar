@@ -1,6 +1,6 @@
 # Mushaffar (مُشفّر)
 
-**Offline-first encrypted password vault & UTC-synced 2FA authenticator** for **iOS, Android, macOS, and Windows**.
+**No account required · Zero-knowledge sync · Offline-first encrypted password vault & UTC-synced 2FA authenticator** for **iOS, Android, macOS, and Windows**.
 
 > Official distribution, cryptographic verification, and tester feedback repository for Mushaffar. See [LICENSE](./LICENSE) for audit-only terms.
 
@@ -46,4 +46,4 @@ dart run bin/verify_backup.dart /path/to/your_backup.mushaffar
 
 ## Tester Feedback & Bug Reports
 
-Open an issue in [Issues](https://github.com/m-1226/mushaffar/issues) with your OS/app version and steps to reproduce.
+Open an issue in [Issues](https://github.com/m-1226/mushaffar/issues) with your OS/app version and steps to reproduce. (Under the Audit-Only [LICENSE](./LICENSE), pull requests are not merged—please share findings or suggestions via Issues.)
